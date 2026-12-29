@@ -1,0 +1,9 @@
+obj/
+bin/
+gen/
+*.apk
+*.apk.idsig
+*.dex
+*.class
+*.keystore
+*.jks
